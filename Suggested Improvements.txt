@@ -1,0 +1,17 @@
+Please find the suggested improvements
+
+1. Payment details can have a download of csv file
+2. Payment details while searching, with custom date, time..  The time lapse can be increased to 15 minutes instead of every one minute.
+3. The sales summary can have the search outlet feature instead of going through top to bottom
+4. In the leave the staff selected are not displayed above the report output.
+5. Include the outlet details in the sales summary..
+6. Include the summary total in the sales summary report CSV
+7. Client details screen to be enhanced..
+8. The editing of therapists, can be made into popup with tabs
+9. The appointment screen on the right side of calendar, can be done thru popups, able to see full details, instead of vertical scroll
+
+
+
+
+
+
